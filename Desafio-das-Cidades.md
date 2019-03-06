@@ -8,7 +8,7 @@ Para a integração com a base de dados foi sugerida a criação de uma API rest
 
 Foi definido que a API terá serviços para atender os seguintes requisitos:
 
-1.Ler o arquivo CSV das cidades para a base de dados;
+1. Ler o arquivo CSV das cidades para a base de dados;
 2. Retornar somente as cidades que são capitais ordenadas por nome;
 3. Retornar o nome do estado com a maior e menor quantidade de cidades e a quantidade de cidades;
 4. Retornar a quantidade de cidades por estado;
